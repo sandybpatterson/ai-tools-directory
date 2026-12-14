@@ -1,5 +1,5 @@
 const catNav = document.getElementById("cat-nav");
-const shelfNav = document.getElementById("shelf-nav");
+const shelfNav = document.getElementById("shelf-nav") || document.getElementById("sbp-hdr");
 const sections = document.querySelectorAll(".category");
 
 function updateNavOffset() {
